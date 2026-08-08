@@ -19,8 +19,8 @@ class CircleShape(pygame.sprite.Sprite):
         self.radius = radius
 
     def draw(self, screen: pygame.Surface) -> None:
-        #pygame.draw.polygon(screen, "white", self.position self.radius, LINE_WIDTH)
-        pygame.draw.circle(screen, "white", self.position, self.radius, LINE_WIDTH)
+        #pygame.draw.circle(screen, "white", self.position, self.radius, LINE_WIDTH)
+        pass
 
     def update(self, dt: float) -> None:
         # must override
