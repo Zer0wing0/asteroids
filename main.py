@@ -60,7 +60,7 @@ def main():
                 if shot.collides(asteroid):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
         pygame.display.flip()   
 
 
